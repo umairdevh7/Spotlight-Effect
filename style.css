@@ -1,0 +1,32 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,
+body {
+    height: 100%;
+    width: 100%;
+    background: #000;
+}
+.vi{
+    height: 100%;
+    width: 100%;
+}
+video{
+    height: 100%;
+    width: 100%;
+}
+:root{
+    --x:200px;
+    --y:200px;
+}
+.box{
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 100%;
+    background: radial-gradient(150px at var(--x) var(--y) , transparent,rgba(0, 0, 0, 0.753));
+}
+
